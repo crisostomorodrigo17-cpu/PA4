@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Promociones</title>
+    <link rel="stylesheet" href="css/estilos.css">
+    <link rel="shortcut icon" href="https://images.squarespace-cdn.com/content/v1/530e6f89e4b0f62bb1b853af/1398958611618-LT9PMYG68GPC86O6XT51/favicon.ico?format=100w" type="image/x-icon">
+    <link rel="stylesheet" href="css/all.min.css">
+    <!-- SweetAlert2 para ventana emergente -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/sweetalert2@11/dist/sweetalert2.min.css">
+    <script src="https://cdn.jsdelivr.net/npm/sweetalert2@11"></script>
+    
+    <style>
+
+        @keyframes animarCupon {
+            0% { transform: scale(1); box-shadow: 0 0 0 0 rgba(255, 193, 7, 0.7); }
+            50% { transform: scale(1.05); box-shadow: 0 0 20px 10px rgba(255, 193, 7, 0.7); }
+            100% { transform: scale(1); box-shadow: 0 0 0 0 rgba(255, 193, 7, 0.7); }
+        }
+
+        .cupon-promo {
+            animation: animarCupon 2s infinite;
+        }
+
+        /* MEDIA QUERIES */
+        @media (max-width: 768px) {
+            .contenedor-promociones {
+                padding: 20px;
+            }
+            .cupon-promo {
+                width: 90%;
+            }
+        }
+        @media (min-width: 769px) {
+            .contenedor-promociones {
+                padding: 40px;
+            }
+            .cupon-promo {
+                width: 600px;
+            }
+        }
+    </style>
+</head>
+<body>
+    <audio src="audio/audio mejorado.mp3" autoplay loop></audio>
+    
+    <div id="cafe">
+        <nav id="navegador">
+            <h1><a href="index.html">fifty coffees</a></h1>
+            <ul class="menu">
+                <li><a href="index.html"><i class="fa-regular fa-heart"></i> Inicio</a></li>
+                <li><a href="blog.html"><i class="fa-solid fa-pencil"></i> Blog</a></li>
+                <li><a href="galeria.html"><i class="fa-solid fa-image"></i> Galeria</a></li>
+                <li><a href="videos.html"><i class="fa-solid fa-video"></i> Videos</a></li>
+                <li><a href="nosotros.html"><i class="fa-solid fa-users"></i> Nosotros</a></li>
+                <li><a href="contactos.html"><i class="fa-solid fa-envelope"></i> Contactos</a></li>
+                <li id="caf"><a href="promociones.html"><i class="fa-solid fa-gift"></i> Promociones</a></li>
+                <li><a href="combos.html"><i class="fa-solid fa-burger"></i> Combos</a></li>
+            </ul>
+        </nav>
+
+        <div class="bloque-degradado-contacto">
+            <div class="contenedor-promociones" style="text-align: center; padding: 40px 20px;">
+                <h1 style="color: #000000; margin-bottom: 20px;"> BIENVENIDO A LA SECCION DE PROMOCIONES</h1></p>
+                <h2 style="color: #000000; margin-bottom: 40px;">Promociones unicas que puedes canjear!</h2>
+                
+                
+                <div class="cupon-promo" style="
+                    background: linear-gradient(135deg, #fff3e0 0%, #ffe0b2 100%);
+                    border: 3px dashed #ff9800;
+                    border-radius: 15px;
+                    padding: 40px;
+                    max-width: 600px;
+                    margin: 0 auto 30px;
+                    text-align: center;
+                    box-shadow: 0 10px 30px rgba(0,0,0,0.2);
+                ">
+                    <h3 style="color: #e65100; font-size: 28px; margin-bottom: 20px;">¡2x1 en Cafes!</h3>
+                    <p style="color: #5d4037; font-size: 16px; margin-bottom: 30px;">
+                        Disfruta las tardes de invierno con nuestro mejor Cafe's 
+                    </p>
+                    <button onclick="mostrarCupon()" style="
+                        background: #ff0000;
+                        color: white;
+                        border: none;
+                        padding: 15px 40px;
+                        font-size: 18px;
+                        border-radius: 8px;
+                        cursor: pointer;
+                        transition: all 0.3s;
+                    " onmouseover="this.style.background='#5d4037'" onmouseout="this.style.background='#795548'">
+                        Reclamar Cupón
+                    </button>
+                </div>
+
+                
+                <div style="
+                    background: linear-gradient(135deg, #e3f2fd 0%, #bbdefb 100%);
+                    border: 3px dashed #2196f3;
+                    border-radius: 15px;
+                    padding: 30px;
+                    max-width: 600px;
+                    margin: 0 auto;
+                    text-align: center;
+                ">
+                    <h3 style="color: #1565c0; font-size: 24px; margin-bottom: 15px;">¡60% OFF en Promociones!</h3>
+                    <p style="color: #000000; margin-bottom: 20px;">Solo este fin de semana</p>
+                    <button onclick="mostrarCupon2()" style="
+                        background: #1976d2;
+                        color: white;
+                        border: none;
+                        padding: 12px 35px;
+                        font-size: 16px;
+                        border-radius: 8px;
+                        cursor: pointer;
+                    ">Haz click en el cupon estimado/a</button>
+                </div>
+            </div>
+
+            <ul class="redes-pie-pagina" style="display: flex; justify-content: center; gap: 20px; padding: 30px 0; list-style: none; margin: 0;">
+                <li><a href="https://x.com/fifty_coffees"><img src="img/gorjeo.png" alt="Twitter" style="width: 30px; height: 30px;"></a></li>
+                <li><a href="https://web.facebook.com/lindsay.ratowsky"><img src="img/facebook.png" alt="Facebook" style="width: 30px; height: 30px;"></a></li>
+                <li><a href="https://www.instagram.com/fifty_coffees/"><img src="img/instagram.png" alt="Instagram" style="width: 30px; height: 30px;"></a></li>
+                <li><a href="https://www.tiktok.com/@fiftysixcoffee_eatery?is_from_webapp=1&sender_device=pc"><img src="img/tik-tok.png" alt="TikTok" style="width: 30px; height: 30px;"></a></li>
+            </ul>
+        </div>
+    </div>
+
+    <script>
+        
+        function mostrarCupon() {
+            Swal.fire({
+                title: 'Activado!',
+                text: 'Muestra el código en caja: ISIL202610',
+                icon: 'success',
+                confirmButtonText: 'Okey',
+                confirmButtonColor: '#795548'
+            });
+        }
+
+        function mostrarCupon2() {
+            Swal.fire({
+                title: '¡Descuento Aplicado!',
+                text: 'Código: ISIL2026',
+                icon: 'info',
+                confirmButtonText: 'Entendido',
+                confirmButtonColor: '#1976d2'
+            });
+        }
+    </script>
+</body>
+</html>
